@@ -2,6 +2,8 @@
 
 A multi-page personal portfolio built with React, TypeScript, and React Router. The site showcases my academic coursework in Software Development at Boston University, my resume, distance running race history and personal records, and a photo gallery.
 
+**Live Site:** [https://vaseitar99.github.io/portfolio](https://vaseitar99.github.io/portfolio)
+
 ## Pages
 
 * **Home (`/`)**
@@ -24,7 +26,7 @@ A multi-page personal portfolio built with React, TypeScript, and React Router. 
 * **React & TypeScript (`.tsx` / `.ts`)**
   Used across all pages and components for state management (category filters, active modals), type-safe props, and helper utilities (`runningUtils.ts`) that parse race times and calculate per-mile paces.
 * **React Router (`react-router-dom`)**
-  Used in `App.tsx`, `Layout.tsx`, and `Header.tsx` to handle client-side multi-page routing (`<BrowserRouter>`, `<Routes>`, `<Outlet>`) and active page highlighting (`<NavLink>`) without full browser reloads.
+  Used in `App.tsx`, `Layout.tsx`, `Header.tsx`, and `ScrollToTop.tsx` via `<HashRouter>` for GitHub Pages-compatible client-side routing, active route highlighting (`<NavLink>`), and automatic scroll-to-top resets on navigation.
 * **HTML5 SVG (`<svg>`)**
   Used in `Header.tsx` to render a custom scalable vector monogram logo (`VS`) with a linear gradient fill.
 * **Semantic HTML5**
@@ -33,8 +35,8 @@ A multi-page personal portfolio built with React, TypeScript, and React Router. 
   Used in component-scoped stylesheets (`Header.css`, `Footer.css`, `Coursework.css`, `Running.css`, `Resume.css`, `Gallery.css`) for responsive multi-column layouts, sticky navigation, CSS counters on course cards, and keyboard focus indicators.
 * **JSON Data Parsing**
   Used on the Running page (`runningResults.json`) to dynamically generate Personal Record cards and populate the sortable/filterable race history table.
-* **Vite & npm**
-  Used for local development bundling, TypeScript compilation, and production builds.
+* **Create React App, npm & GitHub Pages**
+  Used for local development, TypeScript compilation, production bundling, and static deployment via `gh-pages`.
 
 ## Getting Started
 
@@ -45,10 +47,15 @@ A multi-page personal portfolio built with React, TypeScript, and React Router. 
 
 2. **Start the local development server:**
    ```bash
-   npm run dev
+   npm start
    ```
 
 3. **Build for production:**
    ```bash
    npm run build
+   ```
+
+4. **Deploy to GitHub Pages:**
+   ```bash
+   npm run deploy
    ```
