@@ -83,6 +83,14 @@ const PHOTOS: GalleryPhoto[] = [
     location: 'Mount Desert, Maine',
     date: '2026-07-13',
   },
+  {
+    id: 'berlin-marathon',
+    src: `${process.env.PUBLIC_URL}/images/gallery/berlin-marathon.jpg`,
+    title: 'Berlin Marathon',
+    category: 'Running',
+    location: 'Berlin, Germany',
+    date: '2026-09-27',
+  },
 ];
 
 const CATEGORIES = ['All', 'Running', 'Outdoors', 'Travel'] as const;
