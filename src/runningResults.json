@@ -1,0 +1,154 @@
+{
+    "races": [
+        {
+            "title": "Berlin Marathon",
+            "distance": 26.22,
+            "time": "02:46:37",
+            "date": "2026-09-27"
+        },
+        {
+            "title": "Fairfield 5k",
+            "distance": 3.11,
+            "time": "16:03",
+            "date": "2026-06-06"
+        },
+        {
+            "title": "Chicago Marathon",
+            "distance": 26.22,
+            "time": "02:42:39",
+            "date": "2025-10-12"
+        },
+        {
+            "title": "NYC Marathon",
+            "distance": 26.22,
+            "time": "02:47:03",
+            "date": "2024-11-03"
+        },
+        {
+            "title": "SoNo Half Marathon",
+            "distance": 13.11,
+            "time": "01:19:16",
+            "date": "2024-10-06"
+        },
+        {
+            "title": "Faifield Half Marathon",
+            "distance": 13.11,
+            "time": "01:23:33",
+            "date": "2024-06-02"
+        },
+        {
+            "title": "NYC Marathon",
+            "distance": 26.22,
+            "time": "02:51:07",
+            "date": "2023-11-05"
+        },
+        {
+            "title": "SoNo Half Marathon",
+            "distance": 13.11,
+            "time": "01:24:37",
+            "date": "2023-10-01"
+        },
+        {
+            "title": "Pequot Runners Thanksgiving Day Race",
+            "distance": 5,
+            "time": "28:34",
+            "date": "2022-11-24"
+        },
+        {
+            "title": "SoNo Half Marathon",
+            "distance": 13.11,
+            "time": "01:18:47",
+            "date": "2022-10-02"
+        },
+        {
+            "title": "Boston Marathon",
+            "distance": 26.22,
+            "time": "03:25:31",
+            "date": "2022-04-18"
+        },
+        {
+            "title": "Hartford Marathon",
+            "distance": 26.22,
+            "time": "02:54:06",
+            "date": "2021-10-09"
+        },
+        {
+            "title": "1600m Time Trial",
+            "distance": 1,
+            "time": "04:36",
+            "date": "2021-07-04"
+        },
+        {
+            "title": "1600m Time Trial",
+            "distance": 1,
+            "time": "04:45",
+            "date": "2020-03-21"
+        },
+        {
+            "title": "Millersville 1600m",
+            "distance": 1,
+            "time": "04:45",
+            "date": "2019-04-06"
+        },
+        {
+            "title": "Road 5k Time Trial",
+            "distance": 3.11,
+            "time": "16:13",
+            "date": "2020-11-06"
+        },
+        {
+            "title": "Road 5k Time Trial",
+            "distance": 3.11,
+            "time": "16:46",
+            "date": "2020-07-31"
+        },
+        {
+            "title": "Kutztown 800m",
+            "distance": 0.5,
+            "time": "2:08",
+            "date": "2020-02-21"
+        },
+        {
+            "title": "NIRCA National Championships",
+            "distance": 5,
+            "time": "28:01",
+            "date": "2019-11-16"
+        },
+        {
+            "title": "NIRCA Regional Championships",
+            "distance": 5,
+            "time": "27:52",
+            "date": "2019-10-26"
+        },
+        {
+            "title": "Princeton Invitational",
+            "distance": 5,
+            "time": "28:29",
+            "date": "2019-10-20"
+        },
+        {
+            "title": "Paul Short",
+            "distance": 5,
+            "time": "28:58",
+            "date": "2019-10-05"
+        },
+        {
+            "title": "Vermont City Marathon",
+            "distance": 26.22,
+            "time": "03:32:35",
+            "date": "2019-05-26"
+        },
+        {
+            "title": "Bear Breakaway 5k",
+            "distance": 3.11,
+            "time": "18:16",
+            "date": "2019-04-27"
+        },
+        {
+            "title": "Love Run",
+            "distance": 13.11,
+            "time": "1:27:22",
+            "date": "2019-03-31"
+        }
+    ]
+}

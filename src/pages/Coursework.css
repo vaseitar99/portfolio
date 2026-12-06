@@ -1,0 +1,133 @@
+.course-container {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 32px;
+  padding: 40px 8%;
+  align-items: start;
+}
+
+.course-container aside {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid #172554;
+  box-shadow: 0 4px 16px rgba(23, 37, 84, 0.06);
+  height: fit-content;
+}
+
+.course-container aside img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.course-container aside h2 {
+  margin: 0 0 10px;
+  font-size: 1.25rem;
+  color: #172554;
+}
+
+.course-container aside p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #334155;
+}
+
+.courses > h1 {
+  margin: 0 0 24px;
+  font-size: 2rem;
+  color: #0f172a;
+  border-bottom: 3px solid #2563eb;
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  counter-reset: course-counter;
+}
+
+.course {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #172554;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.course:hover {
+  transform: translateY(-3px);
+  border-color: #bfdbfe;
+  border-left-color: #2563eb;
+  box-shadow: 0 8px 20px rgba(23, 37, 84, 0.08);
+}
+
+.course h2 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+  line-height: 1.35;
+  color: #172554;
+}
+
+.course h2::before {
+  counter-increment: course-counter;
+  content: counter(course-counter) ". ";
+  font-weight: 700;
+}
+
+.course p {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.6;
+  color: #475569;
+}
+
+.course-skills {
+  list-style: none;
+  margin: 0;
+  padding: 12px 0 0;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.skill-tag {
+  background-color: #eff6ff;
+  color: #172554;
+  border: 1px solid #bfdbfe;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 9999px;
+}
+
+@media (min-width: 769px) and (max-width: 1000px) {
+  .course-container {
+    grid-template-columns: 230px 1fr;
+    gap: 24px;
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .course-container {
+    grid-template-columns: 1fr;
+    padding: 28px 5%;
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+}
